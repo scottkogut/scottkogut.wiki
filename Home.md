@@ -16,7 +16,7 @@ There are several reasons why you need to keep your teeth clean. Some of the imp
 
 **Makes you more confident -** Taking proper care of teeth gives your teeth that natural shine while also helping you get rid of any bad breath. All these factors in turn lead to more confidence in that person. If you don't take proper care of your teeth, bacteria will start building up which will lead to plaque and bad breath which will make you low on confidence.
 
-Now the question arises how to properly take care of your teeth? The answer is fairly simple. The [url=http://carrumdownsdentalcare.com.au/sandhurst/]dentist Sandhurst[/url], dentist Frankston, Seaford dentist, and all other dentists will always give you the same advice.
+Now the question arises how to properly take care of your teeth? The answer is fairly simple. The [dentist Sandhurst](http://carrumdownsdentalcare.com.au/sandhurst/), dentist Frankston, Seaford dentist, and all other dentists will always give you the same advice.
 
 Always brush your teeth twice a day. 
 Use a soft-bristled brush that can go in between the spaces of your teeth. 
